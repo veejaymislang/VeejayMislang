@@ -70,19 +70,6 @@ I'm a Virtual Assistant, Web and Mobile Developer passionate about creating effi
 ![Make](https://img.shields.io/badge/Make-6D5DF6?style=for-the-badge&logo=make&logoColor=white)
 ![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)
 
----
-
-## 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&theme=github_dark&show_icons=true)
-
----
-
-## 🔥 GitHub Streak
-
-![](https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=github-dark)
-
----
 
 ## 📈 Most Used Languages
 
