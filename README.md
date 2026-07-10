@@ -1,5 +1,5 @@
 # 👋 Hi, I'm Veejay Mislang!
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Virtual+Assistant;Web+Developer;Always+Learning;Welcome+to+my+Profile!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Executive+Virtual+Assistant;Web+Developer;Always+Learning;Welcome+to+my+Profile!)](https://git.io/typing-svg)
 
 ## 💫 About Me
 
