@@ -71,12 +71,6 @@ I'm a Virtual Assistant, Web and Mobile Developer passionate about creating effi
 ![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)
 
 
-## 📈 Most Used Languages
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark)
-
----
-
 ## 🌐 Connect with Me
 
 - LinkedIn
